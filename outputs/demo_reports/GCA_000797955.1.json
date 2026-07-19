@@ -1,0 +1,187 @@
+{
+  "species_confirmed": true,
+  "supported_species": "Escherichia coli",
+  "qc": {
+    "valid": true,
+    "filename": "GCA_000797955.1_Escherichia_coli_CVM_N36400PS_v._1.0_genomic.fna",
+    "checksum_sha256": "b81aa4498a6272964c3974a917f14ae130f158bbd8c1d762383fd9f096e167cd",
+    "file_bytes": 5086589,
+    "errors": [],
+    "warnings": [],
+    "num_records": 103,
+    "total_bases": 5013273,
+    "gc_percent": 50.58,
+    "n_percent": 0.0,
+    "shortest_contig": 211,
+    "longest_contig": 384240,
+    "n50": 135701
+  },
+  "amrfinder": {
+    "backend": "docker",
+    "amrfinder_version": "4.2.7",
+    "database_version": "2026-03-24.1",
+    "input_checksum": "b81aa4498a6272964c3974a917f14ae130f158bbd8c1d762383fd9f096e167cd",
+    "timestamp": "2026-07-19T00:12:13+00:00",
+    "success": true,
+    "error": null
+  },
+  "markers": {
+    "detected_markers": [
+      "acrF",
+      "blaCMY",
+      "blaEC",
+      "mdtM"
+    ],
+    "known_model_markers": [
+      "acrF",
+      "blaCMY",
+      "blaEC",
+      "mdtM"
+    ],
+    "unknown_markers": [],
+    "marker_coverage": 1.0,
+    "dropped_non_amr": []
+  },
+  "predictions": [
+    {
+      "antibiotic": "ampicillin",
+      "predicted_response": "No-call",
+      "resistant_probability": 0.3584,
+      "confidence": 0.6416,
+      "no_call": true,
+      "no_call_reason": "LOW_MODEL_CONFIDENCE",
+      "evidence_category": "Conflicting or insufficient evidence",
+      "detected_known_markers": [
+        "acrF",
+        "blaCMY",
+        "blaEC",
+        "mdtM"
+      ],
+      "detected_unknown_markers": [],
+      "top_positive_associations": [
+        {
+          "marker": "blaCMY",
+          "coefficient": 1.5972,
+          "direction": "toward_resistant"
+        }
+      ],
+      "top_negative_associations": [
+        {
+          "marker": "blaEC",
+          "coefficient": -0.6453,
+          "direction": "toward_susceptible"
+        },
+        {
+          "marker": "acrF",
+          "coefficient": -0.5713,
+          "direction": "toward_susceptible"
+        },
+        {
+          "marker": "mdtM",
+          "coefficient": -0.0312,
+          "direction": "toward_susceptible"
+        }
+      ],
+      "model_limitations": [
+        "Feature weights are statistical model associations, not proven biological mechanisms. No curated drug-specific causal marker map is used.",
+        "Model trained only on E. coli and ampicillin, ciprofloxacin, tetracycline."
+      ]
+    },
+    {
+      "antibiotic": "ciprofloxacin",
+      "predicted_response": "Likely to work",
+      "resistant_probability": 0.018,
+      "confidence": 0.982,
+      "no_call": false,
+      "no_call_reason": null,
+      "evidence_category": "Statistical association only",
+      "detected_known_markers": [
+        "acrF",
+        "blaCMY",
+        "blaEC",
+        "mdtM"
+      ],
+      "detected_unknown_markers": [],
+      "top_positive_associations": [],
+      "top_negative_associations": [
+        {
+          "marker": "acrF",
+          "coefficient": -0.8182,
+          "direction": "toward_susceptible"
+        },
+        {
+          "marker": "blaEC",
+          "coefficient": -0.6396,
+          "direction": "toward_susceptible"
+        },
+        {
+          "marker": "blaCMY",
+          "coefficient": -0.2034,
+          "direction": "toward_susceptible"
+        },
+        {
+          "marker": "mdtM",
+          "coefficient": -0.1416,
+          "direction": "toward_susceptible"
+        }
+      ],
+      "model_limitations": [
+        "Feature weights are statistical model associations, not proven biological mechanisms. No curated drug-specific causal marker map is used.",
+        "Model trained only on E. coli and ampicillin, ciprofloxacin, tetracycline."
+      ]
+    },
+    {
+      "antibiotic": "tetracycline",
+      "predicted_response": "Likely to work",
+      "resistant_probability": 0.0594,
+      "confidence": 0.9406,
+      "no_call": false,
+      "no_call_reason": null,
+      "evidence_category": "Statistical association only",
+      "detected_known_markers": [
+        "acrF",
+        "blaCMY",
+        "blaEC",
+        "mdtM"
+      ],
+      "detected_unknown_markers": [],
+      "top_positive_associations": [
+        {
+          "marker": "blaCMY",
+          "coefficient": 0.4958,
+          "direction": "toward_resistant"
+        }
+      ],
+      "top_negative_associations": [
+        {
+          "marker": "blaEC",
+          "coefficient": -0.836,
+          "direction": "toward_susceptible"
+        },
+        {
+          "marker": "acrF",
+          "coefficient": -0.5519,
+          "direction": "toward_susceptible"
+        },
+        {
+          "marker": "mdtM",
+          "coefficient": -0.3997,
+          "direction": "toward_susceptible"
+        }
+      ],
+      "model_limitations": [
+        "Feature weights are statistical model associations, not proven biological mechanisms. No curated drug-specific causal marker map is used.",
+        "Model trained only on E. coli and ampicillin, ciprofloxacin, tetracycline."
+      ]
+    }
+  ],
+  "limitations": [
+    "Species-level compatibility gate. This prototype does not perform sample-level molecular-target verification.",
+    "Locally generated AMRFinderPlus features may differ from the precomputed MicroBIGG-E training features.",
+    "No species identification is performed; species is user-asserted.",
+    "Feature weights are statistical model associations, not proven biological mechanisms. No curated drug-specific causal marker map is used."
+  ],
+  "lab_confirmation_statement": "Research prototype. Confirm every prediction with standard phenotypic laboratory testing. This system must not make treatment decisions autonomously.",
+  "species_gate_note": "Species-level compatibility gate. This prototype does not perform sample-level molecular-target verification.",
+  "timestamp": "2026-07-19T00:12:23+00:00"
+}

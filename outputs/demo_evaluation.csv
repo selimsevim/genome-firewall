@@ -1,0 +1,7 @@
+asm_acc,antibiotic,lab_phenotype,predicted_response,resistant_probability,confidence,no_call,no_call_reason,recognized_marker_count,unknown_marker_count,marker_coverage,amrfinder_version,agreement
+GCA_000797955.1,ampicillin,resistant,No-call,0.3584,0.6416,True,LOW_MODEL_CONFIDENCE,4,0,1.0,4.2.7,n/a (no-call)
+GCA_003791285.1,ampicillin,susceptible,Likely to work,0.1026,0.8974,False,,3,0,1.0,4.2.7,match
+GCA_002788115.1,ciprofloxacin,resistant,Likely to fail,0.9996,0.9996,False,,27,0,1.0,4.2.7,match
+GCA_003144845.1,ciprofloxacin,susceptible,Likely to work,0.0243,0.9757,False,,3,0,1.0,4.2.7,match
+GCA_000798315.1,tetracycline,resistant,Likely to fail,0.991,0.991,False,,10,2,0.8333,4.2.7,match
+GCA_003774045.1,tetracycline,susceptible,Likely to work,0.0319,0.9681,False,,3,0,1.0,4.2.7,match

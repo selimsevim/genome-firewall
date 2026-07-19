@@ -1,0 +1,49 @@
+# AMRFinderPlus via Bioconda / micromamba.
+#
+# Built and run under linux/amd64 so it works on Apple Silicon through Docker's
+# QEMU emulation. Base image is the official micromamba image (verified on
+# Docker Hub); AMRFinderPlus itself is installed from the bioconda channel.
+#
+# Build (from the repository root):
+#   docker build -t genome-firewall/amrfinderplus:local \
+#       -f docker/Dockerfile.amrfinder docker/
+#
+# Run (handled automatically by genome_firewall/amrfinder.py):
+#   docker run --rm --platform linux/amd64 -v "$PWD:/data" \
+#       genome-firewall/amrfinderplus:local \
+#       amrfinder -n /data/input.fna --organism Escherichia --plus -o /data/output.tsv
+# Platform is set by the build command (docker build --platform linux/amd64 ...)
+# so it is not hard-coded on the FROM line.
+FROM mambaorg/micromamba:2.0.5
+
+# Pin the AMRFinderPlus version where practical. Override at build time with:
+#   --build-arg AMRFINDER_VERSION=4.0.19
+ARG AMRFINDER_VERSION=4.0.19
+
+USER root
+
+# Single-threaded, resilient downloads: QEMU-emulated builds occasionally fail
+# package extraction, so retry the install a few times before giving up.
+ENV MAMBA_NO_LOW_SPEED_LIMIT=1
+RUN micromamba config set download_threads 1 || true \
+    && micromamba config set extract_threads 1 || true \
+    && for attempt in 1 2 3 4; do \
+        echo "AMRFinderPlus install attempt ${attempt}" \
+        && micromamba install -y -n base -c conda-forge -c bioconda \
+            "ncbi-amrfinderplus=${AMRFINDER_VERSION}" \
+        && break \
+        || { echo "attempt ${attempt} failed; cleaning and retrying"; \
+             micromamba clean --all --yes || true; sleep 5; }; \
+    done \
+    && micromamba clean --all --yes \
+    && command -v amrfinder
+
+# Make the base environment's tools available to non-login shells.
+ENV PATH=/opt/conda/bin:$PATH
+
+# Download the AMRFinderPlus reference database at BUILD time so predictions do
+# not trigger a network download. This bakes a fixed database version into the
+# image for reproducibility.
+RUN amrfinder -u
+
+WORKDIR /data

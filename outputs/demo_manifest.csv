@@ -1,0 +1,7 @@
+asm_acc,fasta_path,antibiotic,lab_phenotype,genetic_group,split,downloaded
+GCA_000797955.1,/Users/selim/Desktop/genome_firewall_starter/demo_genomes/ncbi_dataset/data/GCA_000797955.1/GCA_000797955.1_Escherichia_coli_CVM_N36400PS_v._1.0_genomic.fna,ampicillin,resistant,singleton:PDT000045599.1,test,yes
+GCA_003791285.1,/Users/selim/Desktop/genome_firewall_starter/demo_genomes/ncbi_dataset/data/GCA_003791285.1/GCA_003791285.1_PDT000395459.1_genomic.fna,ampicillin,susceptible,PDS000037875.1,test,yes
+GCA_002788115.1,/Users/selim/Desktop/genome_firewall_starter/demo_genomes/ncbi_dataset/data/GCA_002788115.1/GCA_002788115.1_ASM278811v1_genomic.fna,ciprofloxacin,resistant,PDS000247170.1,test,yes
+GCA_003144845.1,/Users/selim/Desktop/genome_firewall_starter/demo_genomes/ncbi_dataset/data/GCA_003144845.1/GCA_003144845.1_ASM314484v1_genomic.fna,ciprofloxacin,susceptible,singleton:PDT000318962.1,test,yes
+GCA_000798315.1,/Users/selim/Desktop/genome_firewall_starter/demo_genomes/ncbi_dataset/data/GCA_000798315.1/GCA_000798315.1_Escherichia_coli_CVM_N33633PS_v._1.0_genomic.fna,tetracycline,resistant,singleton:PDT000045617.1,test,yes
+GCA_003774045.1,/Users/selim/Desktop/genome_firewall_starter/demo_genomes/ncbi_dataset/data/GCA_003774045.1/GCA_003774045.1_PDT000395437.1_genomic.fna,tetracycline,susceptible,PDS000037837.1,test,yes

@@ -1,0 +1,305 @@
+{
+  "species_confirmed": true,
+  "supported_species": "Escherichia coli",
+  "qc": {
+    "valid": true,
+    "filename": "GCA_000798315.1_Escherichia_coli_CVM_N33633PS_v._1.0_genomic.fna",
+    "checksum_sha256": "b5f04044891a6bed56c4435d294dbbc30f043234e95a63796b8205c1bb1b2892",
+    "file_bytes": 5311611,
+    "errors": [],
+    "warnings": [],
+    "num_records": 245,
+    "total_bases": 5220860,
+    "gc_percent": 50.63,
+    "n_percent": 0.0,
+    "shortest_contig": 205,
+    "longest_contig": 303513,
+    "n50": 79822
+  },
+  "amrfinder": {
+    "backend": "docker",
+    "amrfinder_version": "4.2.7",
+    "database_version": "2026-03-24.1",
+    "input_checksum": "b5f04044891a6bed56c4435d294dbbc30f043234e95a63796b8205c1bb1b2892",
+    "timestamp": "2026-07-19T00:13:23+00:00",
+    "success": true,
+    "error": null
+  },
+  "markers": {
+    "detected_markers": [
+      "acrF",
+      "ampC_C-42T",
+      "aph(3'')-Ib",
+      "aph(6)-Id",
+      "blaEC",
+      "floR",
+      "gyrA_S83L",
+      "mdtM",
+      "ompC_G60CfsTer14",
+      "ompF_G320AfsTer28",
+      "sul2",
+      "tet(A)"
+    ],
+    "known_model_markers": [
+      "acrF",
+      "ampC_C-42T",
+      "aph(3'')-Ib",
+      "aph(6)-Id",
+      "blaEC",
+      "floR",
+      "gyrA_S83L",
+      "mdtM",
+      "sul2",
+      "tet(A)"
+    ],
+    "unknown_markers": [
+      "ompC_G60CfsTer14",
+      "ompF_G320AfsTer28"
+    ],
+    "marker_coverage": 0.8333,
+    "dropped_non_amr": []
+  },
+  "predictions": [
+    {
+      "antibiotic": "ampicillin",
+      "predicted_response": "Likely to fail",
+      "resistant_probability": 0.8847,
+      "confidence": 0.8847,
+      "no_call": false,
+      "no_call_reason": null,
+      "evidence_category": "Detected AMR marker and model association",
+      "detected_known_markers": [
+        "acrF",
+        "ampC_C-42T",
+        "aph(3'')-Ib",
+        "aph(6)-Id",
+        "blaEC",
+        "floR",
+        "gyrA_S83L",
+        "mdtM",
+        "sul2",
+        "tet(A)"
+      ],
+      "detected_unknown_markers": [
+        "ompC_G60CfsTer14",
+        "ompF_G320AfsTer28"
+      ],
+      "top_positive_associations": [
+        {
+          "marker": "ampC_C-42T",
+          "coefficient": 1.9289,
+          "direction": "toward_resistant"
+        },
+        {
+          "marker": "gyrA_S83L",
+          "coefficient": 0.6292,
+          "direction": "toward_resistant"
+        },
+        {
+          "marker": "aph(3'')-Ib",
+          "coefficient": 0.4272,
+          "direction": "toward_resistant"
+        },
+        {
+          "marker": "tet(A)",
+          "coefficient": 0.4211,
+          "direction": "toward_resistant"
+        },
+        {
+          "marker": "floR",
+          "coefficient": 0.4184,
+          "direction": "toward_resistant"
+        }
+      ],
+      "top_negative_associations": [
+        {
+          "marker": "blaEC",
+          "coefficient": -0.6453,
+          "direction": "toward_susceptible"
+        },
+        {
+          "marker": "acrF",
+          "coefficient": -0.5713,
+          "direction": "toward_susceptible"
+        },
+        {
+          "marker": "mdtM",
+          "coefficient": -0.0312,
+          "direction": "toward_susceptible"
+        }
+      ],
+      "model_limitations": [
+        "Feature weights are statistical model associations, not proven biological mechanisms. No curated drug-specific causal marker map is used.",
+        "Model trained only on E. coli and ampicillin, ciprofloxacin, tetracycline.",
+        "2 detected marker(s) were not in the training vocabulary and could not inform the model."
+      ]
+    },
+    {
+      "antibiotic": "ciprofloxacin",
+      "predicted_response": "Likely to fail",
+      "resistant_probability": 0.9665,
+      "confidence": 0.9665,
+      "no_call": false,
+      "no_call_reason": null,
+      "evidence_category": "Detected AMR marker and model association",
+      "detected_known_markers": [
+        "acrF",
+        "ampC_C-42T",
+        "aph(3'')-Ib",
+        "aph(6)-Id",
+        "blaEC",
+        "floR",
+        "gyrA_S83L",
+        "mdtM",
+        "sul2",
+        "tet(A)"
+      ],
+      "detected_unknown_markers": [
+        "ompC_G60CfsTer14",
+        "ompF_G320AfsTer28"
+      ],
+      "top_positive_associations": [
+        {
+          "marker": "gyrA_S83L",
+          "coefficient": 2.869,
+          "direction": "toward_resistant"
+        },
+        {
+          "marker": "ampC_C-42T",
+          "coefficient": 0.4628,
+          "direction": "toward_resistant"
+        },
+        {
+          "marker": "floR",
+          "coefficient": 0.4031,
+          "direction": "toward_resistant"
+        },
+        {
+          "marker": "sul2",
+          "coefficient": 0.3788,
+          "direction": "toward_resistant"
+        },
+        {
+          "marker": "tet(A)",
+          "coefficient": 0.3177,
+          "direction": "toward_resistant"
+        }
+      ],
+      "top_negative_associations": [
+        {
+          "marker": "acrF",
+          "coefficient": -0.8182,
+          "direction": "toward_susceptible"
+        },
+        {
+          "marker": "blaEC",
+          "coefficient": -0.6396,
+          "direction": "toward_susceptible"
+        },
+        {
+          "marker": "mdtM",
+          "coefficient": -0.1416,
+          "direction": "toward_susceptible"
+        }
+      ],
+      "model_limitations": [
+        "Feature weights are statistical model associations, not proven biological mechanisms. No curated drug-specific causal marker map is used.",
+        "Model trained only on E. coli and ampicillin, ciprofloxacin, tetracycline.",
+        "2 detected marker(s) were not in the training vocabulary and could not inform the model."
+      ]
+    },
+    {
+      "antibiotic": "tetracycline",
+      "predicted_response": "Likely to fail",
+      "resistant_probability": 0.991,
+      "confidence": 0.991,
+      "no_call": false,
+      "no_call_reason": null,
+      "evidence_category": "Detected AMR marker and model association",
+      "detected_known_markers": [
+        "acrF",
+        "ampC_C-42T",
+        "aph(3'')-Ib",
+        "aph(6)-Id",
+        "blaEC",
+        "floR",
+        "gyrA_S83L",
+        "mdtM",
+        "sul2",
+        "tet(A)"
+      ],
+      "detected_unknown_markers": [
+        "ompC_G60CfsTer14",
+        "ompF_G320AfsTer28"
+      ],
+      "top_positive_associations": [
+        {
+          "marker": "tet(A)",
+          "coefficient": 5.5442,
+          "direction": "toward_resistant"
+        },
+        {
+          "marker": "floR",
+          "coefficient": 0.499,
+          "direction": "toward_resistant"
+        },
+        {
+          "marker": "aph(6)-Id",
+          "coefficient": 0.3589,
+          "direction": "toward_resistant"
+        },
+        {
+          "marker": "sul2",
+          "coefficient": 0.1787,
+          "direction": "toward_resistant"
+        },
+        {
+          "marker": "aph(3'')-Ib",
+          "coefficient": 0.1711,
+          "direction": "toward_resistant"
+        }
+      ],
+      "top_negative_associations": [
+        {
+          "marker": "blaEC",
+          "coefficient": -0.836,
+          "direction": "toward_susceptible"
+        },
+        {
+          "marker": "acrF",
+          "coefficient": -0.5519,
+          "direction": "toward_susceptible"
+        },
+        {
+          "marker": "gyrA_S83L",
+          "coefficient": -0.4181,
+          "direction": "toward_susceptible"
+        },
+        {
+          "marker": "mdtM",
+          "coefficient": -0.3997,
+          "direction": "toward_susceptible"
+        },
+        {
+          "marker": "ampC_C-42T",
+          "coefficient": -0.1543,
+          "direction": "toward_susceptible"
+        }
+      ],
+      "model_limitations": [
+        "Feature weights are statistical model associations, not proven biological mechanisms. No curated drug-specific causal marker map is used.",
+        "Model trained only on E. coli and ampicillin, ciprofloxacin, tetracycline.",
+        "2 detected marker(s) were not in the training vocabulary and could not inform the model."
+      ]
+    }
+  ],
+  "limitations": [
+    "Species-level compatibility gate. This prototype does not perform sample-level molecular-target verification.",
+    "Locally generated AMRFinderPlus features may differ from the precomputed MicroBIGG-E training features.",
+    "No species identification is performed; species is user-asserted.",
+    "Feature weights are statistical model associations, not proven biological mechanisms. No curated drug-specific causal marker map is used."
+  ],
+  "lab_confirmation_statement": "Research prototype. Confirm every prediction with standard phenotypic laboratory testing. This system must not make treatment decisions autonomously.",
+  "species_gate_note": "Species-level compatibility gate. This prototype does not perform sample-level molecular-target verification.",
+  "timestamp": "2026-07-19T00:13:33+00:00"
+}

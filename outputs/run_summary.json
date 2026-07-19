@@ -1,0 +1,8 @@
+{
+  "rows": 3000,
+  "unique_assemblies": 2631,
+  "unique_genetic_groups": 2250,
+  "training_feature_count": 393,
+  "no_call_threshold": 0.8,
+  "split_reused": true
+}

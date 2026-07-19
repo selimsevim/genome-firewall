@@ -1,0 +1,7 @@
+asm_acc,target_acc,biosample_acc,antibiotic,phenotype,genetic_group,split,amr_features
+GCA_000797955.1,PDT000045599.1,SAMN03177663,ampicillin,resistant,singleton:PDT000045599.1,test,acrF|blaCMY|blaEC|mdtM
+GCA_003791285.1,PDT000395459.1,SAMN10221610,ampicillin,susceptible,PDS000037875.1,test,acrF|blaEC|mdtM
+GCA_002788115.1,PDT000267155.1,SAMN04014856,ciprofloxacin,resistant,PDS000247170.1,test,aac(3)-IId|aac(6')-Ib-cr5|aadA5|acrF|aph(3'')-Ib|aph(6)-Id|blaCTX-M-15|blaEC|blaOXA-1|blaTEM|blaTEM-1|blaTEMp_G162T|catB3|cyaA_S352T|dfrA17|gyrA_D87N|gyrA_S83L|mph(A)|mrx(A)|ompF_Y253EfsTer3|parC_S80I|parE_S458A|sul1|sul2|tet(A)|tet(B)
+GCA_003144845.1,PDT000318962.1,SAMN06641940,ciprofloxacin,susceptible,singleton:PDT000318962.1,test,acrF|blaEC|mdtM
+GCA_000798315.1,PDT000045617.1,SAMN03177623,tetracycline,resistant,singleton:PDT000045617.1,test,acrF|ampC_C-42T|aph(3'')-Ib|aph(6)-Id|blaEC|floR|gyrA_S83L|mdtM|ompC_G60CfsTer14|ompF_G320AfsTer28|sul2|tet(A)
+GCA_003774045.1,PDT000395437.1,SAMN10221439,tetracycline,susceptible,PDS000037837.1,test,acrF|blaEC|mdtM

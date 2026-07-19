@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Downloaded demo genomes (regenerate with scripts/download_demo_genomes.sh)
+demo_genomes/
+
+# OS
+.DS_Store
+
+# Local editor / assistant config
+.claude/
+
+# Keep tracked outputs (split, metrics, plots, demo reports) so the split is
+# preserved. Do NOT ignore outputs/.
